@@ -1,6 +1,6 @@
 /* =========================================================
    Publications page  ·  matches site palette
-   background  #FBFAF4   primary teal  #20808D
+   background  #FAF8F5   primary teal  #20808D
    hover       #20B8CD   card border   #2CA0AB
    soft accent #BADFDE
    ========================================================= */
@@ -45,7 +45,7 @@
 
 /* ---------- Card ---------- */
 .pub-card {
-  background-color: #FBFAF4;
+  background-color: #FAF8F5;
   border: 1px solid #2CA0AB;
   border-radius: 12px;
   padding: 1.5rem 1.75rem;
@@ -121,26 +121,26 @@
 /* Active — filled (use for "Read paper" once published) */
 .pub-btn-primary {
   background-color: #20808D;
-  color: #FBFAF4 !important;
+  color: #FAF8F5 !important;
   border-color: #20808D;
 }
 .pub-btn-primary:hover,
 .pub-btn-primary:focus {
   background-color: #20B8CD;
   border-color: #20B8CD;
-  color: #FBFAF4 !important;
+  color: #FAF8F5 !important;
 }
 
 /* Active — outline (use for "View code" once released) */
 .pub-btn-outline {
-  background-color: #FBFAF4;
+  background-color: #FAF8F5;
   color: #20808D !important;
   border: 1px solid #20808D;
 }
 .pub-btn-outline:hover,
 .pub-btn-outline:focus {
   background-color: #20B8CD;
-  color: #FBFAF4 !important;
+  color: #FAF8F5 !important;
   border-color: #20B8CD;
 }
 
@@ -152,7 +152,7 @@
   border-color: #cfe3e3;
 }
 .pub-btn-soon.pub-btn-outline {
-  background-color: #FBFAF4;
+  background-color: #FAF8F5;
   color: #9aa8ab !important;
   border: 1px dashed #b7c4c6;
 }

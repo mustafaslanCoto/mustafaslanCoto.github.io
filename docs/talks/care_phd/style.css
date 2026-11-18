@@ -42,7 +42,7 @@
   font-weight: bold;
 }
 .reveal {
-    background-color: #FBFAF4; /* Replace with your desired color */
+    background-color: #FAF8F5; /* Replace with your desired color */
 }
 
 
@@ -74,7 +74,7 @@ div.callout .callout-title {
 
 /* Set background color for all images */
 img {
-    background-color: #FBFAF4; /* Replace with your desired hex color */
+    background-color: #FAF8F5; /* Replace with your desired hex color */
 }
 
 /* Custom class for left border only */

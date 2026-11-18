@@ -11,7 +11,7 @@
 
 /* .btn-download-cv {
     background-color: #20808D !important;
-    color: #FBFAF4 !important;
+    color: #FAF8F5 !important;
     border-color: #20808D !important;
     border-radius: 8px !important;
     font-weight: bold !important;
@@ -21,18 +21,18 @@
 
 .btn-download-cv:hover {
     background-color: #20B8CD !important;
-    color: #FBFAF4 !important;
+    color: #FAF8F5 !important;
 }
 
 /* Target the icon specifically */
 /* .btn-download-cv i {
-    color: #FBFAF4 !important;
+    color: #FAF8F5 !important;
     font-size: 16px !important;
     margin-right: 6px !important;
 }
 
 .btn-download-cv:hover i {
-    color: #FBFAF4 !important;
+    color: #FAF8F5 !important;
 } */
 
 
@@ -46,7 +46,7 @@
 .btn-download-cv:focus,
 .btn-download-cv:focus-visible {
     background-color: #20808D !important;
-    color: #FBFAF4 !important;
+    color: #FAF8F5 !important;
     border-color: #20808D !important;
     border-radius: 8px !important;
     font-weight: bold !important;
@@ -70,7 +70,7 @@
 .btn-download-cv:active i,
 .btn-download-cv:focus i,
 .btn-download-cv:focus-visible i {
-    color: #FBFAF4 !important;
+    color: #FAF8F5 !important;
     font-size: 16px !important;
     margin-right: 6px !important;
 }
