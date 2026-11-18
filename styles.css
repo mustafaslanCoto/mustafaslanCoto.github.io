@@ -1,4 +1,4 @@
-/* background-color: #FBFAF4 */
+/* background-color: #FAF8F5 */
 /* button colors and links: #20808D */
 /* hover color for buttons and links: #20B8CD */
 /* navbar hover color: #1FB8CD */
@@ -8,7 +8,7 @@
 /* Force social buttons to use your custom colors */
 .btn-outline-primary,
 .btn-outline-primary:visited {
-  background-color: #FBFAF4 !important;
+  background-color: #FAF8F5 !important;
   color: #20808D !important;
   border: 1px solid #20808D !important;
   box-shadow: none !important;
@@ -18,7 +18,7 @@
 .btn-outline-primary:focus,
 .btn-outline-primary:active {
   background-color: #20B8CD !important;
-  color: #FBFAF4 !important;
+  color: #FAF8F5 !important;
   border: 1px solid #20B8CD !important;
   text-decoration: none !important;
 }
@@ -38,7 +38,7 @@
 .btn-outline-primary:hover svg,
 .btn-outline-primary:focus svg,
 .btn-outline-primary:active svg {
-  color: #FBFAF4 !important;
+  color: #FAF8F5 !important;
   fill:#20B8CD !important;
 }
 
@@ -47,7 +47,7 @@
 
 /* Style Quarto about page social buttons */
 .about-link {
-  background-color:#FBFAF4 !important;
+  background-color:#FAF8F5 !important;
   color: #20808D !important;
   border: 1px solid #20808D !important;
   /* border: none !important; */
@@ -81,7 +81,7 @@
 .about-link:hover, .about-link:focus {
   border-color: #20B8CD !important;
   color: #20B8CD !important;
-  background-color: #FBFAF4 !important;
+  background-color: #FAF8F5 !important;
   text-decoration: none !important;
 }
 
@@ -115,7 +115,7 @@ p a:hover, p a:focus {
 
 
 .navbar {
-  background-color:	#FBFAF4 !important; /* Replace with your preferred color */
+  background-color:	#FAF8F5 !important; /* Replace with your preferred color */
 }
 
 
@@ -218,12 +218,12 @@ a[href*="linkedin.com"]:hover {
 }
 
 body {
-  background-color: #FBFAF4 /* Example: a light grey. Change to any color you like */
+  background-color: #FAF8F5 /* Example: a light grey. Change to any color you like */
 }
 
 
 .nav-footer {
-    background-color: #FBFAF4 !important;
+    background-color: #FAF8F5 !important;
 }
 
 
@@ -234,7 +234,7 @@ body {
 
 /* Change the background and border of the project cards */
 .quarto-grid-item.card {
-  background-color: #FBFAF4; /* Light grey, or try #e9ecef */
+  background-color: #FAF8F5; /* Light grey, or try #e9ecef */
   border-radius: 10px;       /* Rounds the corners for a 'cool' look */
   border: 1px solid #2CA0AB;
   transition: transform 0.2s; /* Adds a subtle lift effect on hover */
