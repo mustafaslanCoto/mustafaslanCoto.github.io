@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
 /* background-color: #FAF8F5 */
 /* button colors and links: #20808D */
 /* hover color for buttons and links: #20B8CD */
@@ -114,60 +115,6 @@ p a:hover, p a:focus {
 }
 
 
-.navbar {
-  background-color:	#FAF8F5 !important; /* Replace with your preferred color */
-}
-
-
-/* Navbar text links */
-.navbar .nav-link,
-.navbar-nav .nav-link {
-  transition: color 0.2s, text-decoration 0.2s;
-  /* color: #091717 !important; */
-}
-
-
-/* Hover effect for navbar text links */
-.navbar .nav-link:hover,
-.navbar-nav .nav-link:hover,
-.navbar .nav-link:focus,
-.navbar-nav .nav-link:focus {
-  color: #1FB8CD !important;
-  text-decoration: none !important; /* Optional: underline on hover */
-}
-
-/* Hover effect for navbar tools (icons) - Multiple selectors to cover different structures */
-.navbar .navbar-nav .nav-item .nav-link i:hover,
-.navbar-nav .nav-item .nav-link:hover i,
-.navbar .navbar-nav .nav-item .nav-link:focus i,
-.navbar-nav .nav-item .nav-link:focus i {
-  color: #1FB8CD !important;
-}
-
-/* Target tools section specifically */
-.navbar-nav .navbar-tools .nav-item .nav-link:hover,
-.navbar-tools .nav-item .nav-link:hover,
-.navbar-tools .nav-link:hover {
-  color: #1FB8CD !important;
-}
-
-/* Target Bootstrap icons specifically */
-.navbar .bi:hover,
-.navbar-nav .bi:hover,
-.navbar-tools .bi:hover {
-  color: #1FB8CD !important;
-}
-
-
-
-/* Target all possible tool link structures for tools */
-.navbar .navbar-nav .nav-item .nav-link[href^="mailto:"]:hover,
-.navbar .navbar-nav .nav-item .nav-link[href*="github"]:hover,
-.navbar .navbar-nav .nav-item .nav-link[href*="linkedin"]:hover,
-.navbar-tools .nav-item .nav-link:hover,
-.navbar-tools a:hover {
-  color: #1FB8CD !important;
-}
 
 /* Fallback - target any anchor with these specific hrefs */
 a[href^="mailto:"]:hover,
@@ -177,14 +124,6 @@ a[href*="linkedin.com"]:hover {
 }
 
 
-/* Highlight the active navbar link */
-.navbar .navbar-nav .nav-link.active {
-  color: #20808D !important;
-  font-weight: bold;
-  /* Optional: add underline or background for more emphasis */
-  /* text-decoration: underline; */
-  /* background-color: #fbe6ec; */
-}
 
 /* Highlight the active TOC link */
 .toc-active .nav-link.active,
@@ -205,17 +144,88 @@ a[href*="linkedin.com"]:hover {
 
 
 
-/* Home link (site title) in the navbar */
-.navbar .navbar-brand {
-  transition: color 0.2s;
+/* =========================================================
+   NAVBAR — Off White on Turquoise 500 (contrast 4.4:1 → use medium weight / larger text)
+   Narrow serif (Newsreader) to match the home-page slogan
+   ========================================================= */
+.navbar {
+  background-color: #20808D !important;   /* Turquoise 500 */
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
 }
 
-/* Hover effect for Home link */
-.navbar .navbar-brand:hover,
-.navbar .navbar-brand:focus {
-  color: #1FB8CD !important;
-  text-decoration: none; /* Optional: underline on hover */
+/* Brand, menu links and tool icons */
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar-nav .nav-link,
+.navbar .bi,
+.navbar-tools a {
+  color: #FAF8F5 !important;              /* Off White */
+  transition: color 0.2s, border-color 0.2s;
 }
+.navbar .navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.navbar .nav-link {
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
+  border-bottom: 2px solid transparent;
+}
+
+/* Light turquoise is too low-contrast on #20808D, so hover stays
+   off-white and adds a soft underline + slightly deeper background */
+.navbar .nav-link { font-weight: 500; border-radius: 4px 4px 0 0; }
+
+.navbar .navbar-brand:hover,
+.navbar .navbar-brand:focus,
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar-nav .nav-link:hover i,
+.navbar .bi:hover,
+.navbar-tools a:hover,
+.navbar-tools a:hover .bi {
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  background-color: rgba(17, 79, 86, 0.25);       /* hint of Turquoise 700 */
+  border-bottom-color: rgba(250, 248, 245, 0.55);
+}
+
+/* Active page: bold off-white with a solid off-white underline */
+.navbar .navbar-nav .nav-link.active {
+  color: #FAF8F5 !important;
+  font-weight: 700;
+  border-bottom-color: #FAF8F5;
+}
+
+/* Navbar social icons (e-mail, GitHub, LinkedIn) — round highlight on hover.
+   Quarto renders these as a.quarto-navigation-tool inside .quarto-navbar-tools */
+.quarto-navbar-tools a.quarto-navigation-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.quarto-navbar-tools a.quarto-navigation-tool:hover,
+.quarto-navbar-tools a.quarto-navigation-tool:focus-visible {
+  background-color: #114F56;                      /* Turquoise 700 */
+  transform: translateY(-2px);
+}
+.quarto-navbar-tools a.quarto-navigation-tool:hover .bi,
+.quarto-navbar-tools a.quarto-navigation-tool:focus-visible .bi {
+  color: #FFFFFF !important;
+}
+
+/* Mobile hamburger + search icon */
+.navbar .navbar-toggler { border-color: rgba(250, 248, 245, 0.4); }
+.navbar .aa-DetachedSearchButtonIcon,
+.navbar #quarto-search .aa-SubmitIcon { color: #FAF8F5 !important; }
+
 
 body {
   background-color: #FAF8F5 /* Example: a light grey. Change to any color you like */

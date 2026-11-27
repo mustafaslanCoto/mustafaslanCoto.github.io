@@ -1,33 +1,183 @@
 ---
-title: "PhD Researcher & Data Scientist"
-subtitle: "[Cardiff University](https://www.cardiff.ac.uk/)"
+pagetitle: "Mustafa Aslan | PhD Researcher & Data Scientist"
 image: images/pphoto.jpeg
-card-style: "summary"
 css: index.css
-about:
-    template: trestles
-    image-shape: round
-    links:
-        - icon: envelope
-          text: e-mail
-          href: mailto:aslanm@cardiff.ac.uk
-        - icon: github
-          text: Github
-          href: https://github.com/mustafaslanCoto
-        - icon: linkedin
-          text: LinkedIn
-          href: https://www.linkedin.com/in/aslanmu/
-        - icon: mortarboard-fill
-          text: University
-          href: https://profiles.cardiff.ac.uk/staff/aslanm
+page-layout: full
+toc: false
+resources:
+  - assets/scenario-tree.js
 ---
 
-I am a PhD researcher in the [Data Lab for Social Good Research Group](https://www.cardiff.ac.uk/research/explore/research-units/data-lab-for-social-good) at Cardiff University, UK. My research focuses on reducing delays and inefficiencies in hospital discharge processes and patient flow. Specifically, I work to improve discharge care coordination and operational effectiveness, including workforce planning and patient care delivery. To achieve this, I develop decision-making frameworks that integrate probabilistic predictive models with sequential optimization techniques. My work also leverages machine learning based causal inference methods to provide actionable insights for healthcare providers and administrators on the factors contributing to discharge delays and inefficiencies. In addition to my PhD work, I lead research seminars within the Data Lab for Social Good Research Group.
-
-I am passionate about mathematical modeling and uncertany quantification to address complex healthcare challenges under uncertainty. I particularly enjoy building these models from scratch in Python as reusable packages, with applications in healthcare operations and patient care delivery.
+<script src="assets/scenario-tree.js" defer></script>
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-:::{.text-center}
+::::: {.home-wrap}
+
+:::: {.hero}
+
+::: {.hero-photo}
+![](images/pphoto.jpeg){.hero-img fig-alt="Mustafa Aslan"}
+
+::: {.hero-links}
+[<i class="fas fa-envelope"></i> E-mail](mailto:aslanm@cardiff.ac.uk)
+[<i class="fab fa-github"></i> GitHub](https://github.com/mustafaslanCoto)
+[<i class="fab fa-linkedin"></i> LinkedIn](https://www.linkedin.com/in/aslanmu/)
+[<i class="fas fa-graduation-cap"></i> University profile](https://profiles.cardiff.ac.uk/staff/aslanm)
 [<i class="fas fa-download"></i> Download CV](CV/CV.pdf){.btn .btn-sm .btn-download-cv}
 :::
+:::
+
+::: {.hero-text}
+[Smart forecasting for **better decisions...**]{.hero-slogan}
+
+[PhD Researcher & Data Scientist]{.hero-title}
+
+[[Cardiff University](https://www.cardiff.ac.uk/) · [Data Lab for Social Good](https://www.cardiff.ac.uk/research/explore/research-units/data-lab-for-social-good)]{.hero-subtitle}
+
+I am a PhD researcher in the Data Lab for Social Good Research Group at Cardiff University, UK. My research tackles **delays and inefficiencies in hospital discharge and patient flow**. To address them, I develop decision-making frameworks that combine probabilistic forecasting, sequential optimisation and causal machine learning, helping healthcare providers coordinate discharge care, plan their workforce and deliver patient care more effectively under uncertainty.
+
+I also enjoy developing predictive models from scratch in Python as reusable open-source packages, such as [`peshbeen`](https://mustafaslancoto.github.io/peshbeen/) for forecasting, so that research can move into real-world practice across domains.
+
+::: {.cta-row}
+[See my open-source projects <i class="fas fa-arrow-up-right"></i>](projects/index.qmd){.cta-btn .cta-primary}
+[See my publications <i class="fas fa-arrow-up-right"></i>](publications/index.qmd){.cta-btn .cta-primary}
+[See my talks <i class="fas fa-arrow-up-right"></i>](talks/index.qmd){.cta-btn .cta-primary}
+:::
+:::
+
+::::
+
+::: {.scenario-band aria-hidden="true"}
+:::
+
+[Research Focus]{.section-label}
+
+:::::: {.focus-layout}
+
+::::: {.pipeline}
+
+[<i class="fas fa-link"></i> Forecast-informed decisions: from uncertain futures to better choices]{.group-label}
+
+:::: {.pipeline-row}
+
+::: {.focus-card}
+[<i class="fas fa-chart-line"></i>]{.focus-icon}
+
+### Smart Forecasting
+
+Well-calibrated probabilistic forecasts that **quantify the full range of future uncertainty**, rather than offering a single best guess.
+:::
+
+::: {.flow-arrow}
+[<i class="fas fa-arrow-right-long"></i>]{.arrow-icon}
+[full forecast<br>distributions]{.arrow-text}
+:::
+
+::: {.focus-card}
+[<i class="fas fa-route"></i>]{.focus-icon}
+
+### Sequential Decision Optimisation
+
+Optimisation that embeds these forecasts into **adaptive decision policies**, revising decisions over time as uncertainty is progressively revealed.
+:::
+
+::::
+
+[<i class="fas fa-bullseye"></i> **Robust, timely decisions** for discharge coordination, workforce planning and patient care]{.outcome}
+
+:::::
+
+::: {.focus-card .causal-card}
+[<i class="fas fa-diagram-project"></i>]{.focus-icon}
+
+### Causal Machine Learning
+
+Understanding the **isolated impact of key factors** on the usage of healthcare resources, explaining *why* delays happen beyond correlation, to inform **evidence-based policies** that improve resource management and patient care.
+
+[<i class="fas fa-lightbulb"></i> Actionable insight for providers]{.card-tag}
+:::
+
+::::::
+
+[Awards]{.section-label}
+
+:::: {.awards-grid}
+
+::: {.award-card}
+[<i class="fas fa-graduation-cap"></i>]{.award-icon} [Aug 2024]{.award-date}
+
+### ESRC / WGSSS Studentship
+
+[Welsh Graduate School for the Social Sciences]{.award-org}
+
+Competitive ESRC doctoral studentship awarded through WGSSS to fund my PhD on **probabilistic modelling for hospital discharge planning** at Cardiff University.
+:::
+
+::: {.award-card .award-featured}
+[<i class="fas fa-trophy"></i>]{.award-icon} [2026]{.award-date}
+
+### Winner: SPHERE-PPL Forecasting Contest
+
+[[NHS Acute Patient Harm Forecasting](https://github.com/SPHERE-PPL/NHS-EAD-forecast)]{.award-org}
+
+[🥇 1st Place · 1–5 day horizon]{.award-pill} [🥈 2nd Place · 5–10 day horizon]{.award-pill}
+
+As part of the *Data Lab for Social Good* team, **I developed the winning forecasting model**, built with my open-source package [`peshbeen`](https://mustafaslancoto.github.io/peshbeen/), to forecast daily avoidable NHS deaths from ED admission delays, competing alongside **Microsoft Research**.
+
+[[<i class="fab fa-github"></i> View the contest & results](https://github.com/SPHERE-PPL/NHS-EAD-forecast)]{.award-link}
+:::
+
+::: {.award-card}
+[<i class="fas fa-microphone-lines"></i>]{.award-icon} [Sep 2025]{.award-date}
+
+### Best Presentation Award
+
+[5th Welsh Postgraduate Research Cluster Workshop]{.award-org}
+
+Recognised for the best research presentation, communicating forecasting and decision-making methods for healthcare operations.
+:::
+
+::::
+
+:::::
+
+```{=html}
+<script>
+/* Typewriter effect for the hero slogan (plays once on page load).
+   The full slogan is already in the HTML, so it still shows without JS,
+   and the animation is skipped for users who prefer reduced motion. */
+document.addEventListener("DOMContentLoaded", function () {
+  var el = document.querySelector(".hero-slogan");
+  if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  // Split the slogan into plain and bold segments
+  var segments = [];
+  el.childNodes.forEach(function (n) {
+    segments.push({ text: n.textContent, bold: n.nodeName === "STRONG" });
+  });
+
+  el.textContent = "";
+  el.classList.add("typing");
+  var caret = document.createElement("span");
+  caret.className = "type-caret";
+  el.appendChild(caret);
+
+  var seg = 0, ch = 0, target = null;
+  function tick() {
+    if (seg >= segments.length) {
+      setTimeout(function () { el.classList.remove("typing"); }, 1800); // caret fades out
+      return;
+    }
+    if (!target) {
+      target = segments[seg].bold ? document.createElement("strong") : document.createTextNode("");
+      el.insertBefore(target, caret);
+    }
+    target.textContent += segments[seg].text.charAt(ch++);
+    if (ch >= segments[seg].text.length) { seg++; ch = 0; target = null; }
+    setTimeout(tick, 55 + Math.random() * 45);   // slightly irregular, like real typing
+  }
+  setTimeout(tick, 400);
+});
+</script>
+```
