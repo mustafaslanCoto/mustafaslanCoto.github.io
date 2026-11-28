@@ -22,9 +22,11 @@ link-external-newwindow: true
 
 [<i class="fas fa-bookmark"></i> Slides](../wgsss2026_bangor/present.qmd){.btn .btn-sm .btn-outline-primary}
 
+::: {.talk-meta}
 **Date:** November 2, 2026 \
 **Event:** 6th Welsh Postgraduate Research Conference 2026 — Wales Graduate School for the Social Sciences (WGSSS) (*Economy, Enterprise, and Productivity Cluster*) \
 **Location:** Prichard Jones Hall, Bangor University, UK
+:::
 
 ## Context
 

@@ -18,9 +18,11 @@ link-external-newwindow: true
 <!-- [<i class="fab fa-python"></i> Code](../rl/rl.ipynb){.btn .btn-sm .btn-outline-primary} -->
 
 
+::: {.talk-meta}
 **Date:** February 13, 2026 10:00 AM – 13:00 PM\
 **Event:** Data Lab for Social Good Training Session\
 **Location:** Aberconway Building Meeting Room, Cardiff University, UK
+:::
 
 ## Who is the course for?
 

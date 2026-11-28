@@ -19,9 +19,11 @@ link-external-newwindow: true
 
 [<i class="fas fa-bookmark"></i> Slides](../exeter/exeter_slides.qmd){.btn .btn-sm .btn-outline-primary}
 
+::: {.talk-meta}
 **Date:** July 11 2026 12:00-17:00 \
 **Event:** University of Exeter Visit \
 **Location:** Exeter, UK\
+:::
 
 ## Context
 

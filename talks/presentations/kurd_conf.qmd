@@ -20,9 +20,11 @@ link-external-newwindow: true
 
 [<i class="fas fa-bookmark"></i> Slides](../kurdish_aademic_conf/present.qmd){.btn .btn-sm .btn-outline-primary}
 
+::: {.talk-meta}
 **Date:** Oct 7 2026 13:00-17:00 \
 **Event:** Kurdish Annual Conference 2026\
 **Location:** University of South Wales, Cardiff UK
+:::
 
 ## Context
 

@@ -21,9 +21,11 @@ link-external-newwindow: true
 
 [<i class="fas fa-bookmark"></i> Slides](../wgsss/slides.qmd){.btn .btn-sm .btn-outline-primary}
 
+::: {.talk-meta}
 **Date:** Sep 16 2025 11:00 AM – 13:00 PM\
 **Event:** 5th Welsh Postgraduate Research Cluster Workshop\
 **Location:** School of Management, Swansea University, UK
+:::
 
 ## Context
 

@@ -21,9 +21,11 @@ link-external-newwindow: true
 [<i class="fab fa-python"></i> Code](../rl/rl.ipynb){.btn .btn-sm .btn-outline-primary}
 
 
+::: {.talk-meta}
 **Date:** May 29, 2025 10:00 AM – 13:00 PM\
 **Event:** Data Lab for Social Good Training Session\
 **Location:** Aberconway Building Meeting Room, Cardiff University, UK
+:::
 
 ## Who is the course for?
 This course is designed for researchers and postgraduate students who want to apply Reinforcement Learning (RL) to real-world decision-making in interdisciplinary settings, including supply chains, healthcare, and operational contexts across diverse industries. It is especially relevant for those working on problems involving sequential decision-making under uncertainty.

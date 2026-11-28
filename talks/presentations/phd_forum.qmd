@@ -19,9 +19,11 @@ link-external-newwindow: true
 
 [<i class="fas fa-bookmark"></i> Slides](../care_phd/slides.qmd){.btn .btn-sm .btn-outline-primary}
 
+::: {.talk-meta}
 **Date:** Apr 23 2026 12:00-17:00 \
 **Event:** Care PhD Forum\
 **Location:** Spark, Cardiff University, UK
+:::
 
 ## Context
 

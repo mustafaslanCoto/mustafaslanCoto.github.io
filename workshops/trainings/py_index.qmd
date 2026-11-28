@@ -17,6 +17,8 @@ link-external-newwindow: true
 
 [<i class="fas fa-bookmark"></i> Slides](../intro_python/intro_to_python_part_3.qmd){.btn .btn-sm .btn-outline-primary}
 
+::: {.talk-meta}
 **Date:** Mar 3 2025 11:00 AM – 13:00 PM\
 **Event:** Data Lab for Social Good Training Session\
 **Location:** Aberconway Building Meeting Room, Cardiff University, UK
+:::

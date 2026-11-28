@@ -1,4 +1,6 @@
 ---
+title: "Talks"
+subtitle: "Conference presentations, invited talks and seminars"
 listing: 
   - id: talks
     contents: presentations

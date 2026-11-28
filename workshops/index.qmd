@@ -1,26 +1,9 @@
 ---
+title: "Workshops"
+subtitle: "Hands-on training sessions I have designed and delivered"
 listing: 
   - id: dl4sg
     contents: trainings
     type: default
     sort: date desc
 ---
-
-<!-- ---
-listing: 
-  contents: 
-    - "rl/*.qmd"
-  type: default
-  sort: date desc
---- -->
-
-<!-- ## Probability and Statistics
-
-:::{#probability-statistics}
-
-:::
-
-## Stocastic Optimization and Reinforcement Learning
-
-:::{#reinforcement-rearning}
-::: -->

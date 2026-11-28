@@ -21,9 +21,11 @@ link-external-newwindow: true
 
 [<i class="fas fa-bookmark"></i> Slides](../qqf/slides.qmd){.btn .btn-sm .btn-outline-primary}
 
+::: {.talk-meta}
 **Date:** Mar 13 2026 12:00-17:00 \
 **Event:** Quarterly Forecasting Forum\
 **Location:** Cardiff Business School, Cardiff University, UK
+:::
 
 ## Context
 

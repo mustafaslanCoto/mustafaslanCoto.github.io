@@ -21,9 +21,11 @@ link-external-newwindow: true
 
 [<i class="fas fa-bookmark"></i> Slides](../sword/sword_slides.qmd){.btn .btn-sm .btn-outline-primary}
 
+::: {.talk-meta}
 **Date:** Oct 9 2025 18:15 PM\
 **Event:** SWORD network event\
 **Location:** School of Mathematics, Cardiff University, UK
+:::
 
 ## Context
 

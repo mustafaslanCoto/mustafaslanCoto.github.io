@@ -177,7 +177,7 @@
   {
     "objectID": "talks/index.html",
     "href": "talks/index.html",
-    "title": "MUSTAFA ASLAN",
+    "title": "Talks",
     "section": "",
     "text": "Forecasting of Hospital Patient Flow: An Interdependent Multi-Series Approach to Cross-Specialty Dynamics\n\n\n\n6th Welsh Postgraduate Research Conference 2026 (WGSSS)\n\n\n\n\n\n\nNov 2, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Causal Impacts of Diagnosis on Length of Stay to Reclaimed Hospital Bed Capacity\n\n\n\nSouth Wales OR Network Event\n\n\n\n\n\n\nOct 14, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nDischarge Care Coordination in Healthcare: Leveraging AI for Improved Patient Outcomes\n\n\n\nKurdish Annual Conference 2026\n\n\n\n\n\n\nOct 7, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nForecasting Severe Acute Patient Harm Resulting from Emergency Department Delays\n\n\n\n\n\n\n\n\n\n\nSep 23, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nForecast all at once: A multi-series forecasting approach for hospital discharges and admissions\n\n\n\nThe Operational Research Society\n\n\n\n\n\n\nSep 10, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nIntegrating Regime-Switching Probabilistic Forecasts into Stochastic Optimization for Nurse Rostering in Mental Health Wards\n\n\n\nThe 24th Conference of the International Federation of Operational Research Societies\n\n\n\n\n\n\nJul 13, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Admission to Discharge: Dynamically Updating Length of Stay Forecasts with Causal Diagnostic and Operational Penalties\n\n\n\nUniversity of Exeter, UK - July 11 2026\n\n\n\n\n\n\nJun 11, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nAI in Research & Social Care\n\n\n\nCare PhD Forum\n\n\n\n\n\n\nApr 23, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nForecast-Driven Two-Stage Stochastic Programming for Nurse Rostering in Mental Healthcare\n\n\n\nQuarterly Forecasting Forum\n\n\n\n\n\n\nMar 13, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nEnhancing Discharge Care Planning: A Probabilistic Data-Driven Approach\n\n\n\nSWORD Network Event - Postgraduate OR Presentations\n\n\n\n\n\n\nOct 9, 2025\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nForecasting Mental Health Hospital Bed Occupancy: A Regime-Switching AutoRegressive Hidden Markov Model Approach\n\n\n\n5th Welsh Postgraduate Research Cluster Workshop in Economy, Enterprise and Productivity\n\n\n\n\n\n\nSep 16, 2025\n\n\nMustafa Aslan\n\n\n\n\n\nNo matching items"
   },
@@ -3299,7 +3299,7 @@
   {
     "objectID": "workshops/index.html",
     "href": "workshops/index.html",
-    "title": "MUSTAFA ASLAN",
+    "title": "Workshops",
     "section": "",
     "text": "Causal Inference via Machine Learning\n\n\n\nWorkshop\n\n\n\n\n\n\nFeb 13, 2026\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nIntroduction to Reinforcement Learning\n\n\n\nWorkshop\n\n\n\n\n\n\nMay 22, 2025\n\n\nMustafa Aslan\n\n\n\n\n\n\n\n\n\n\n\n\nBasics of Python and Introduction to Quarto in Visual Studio Code\n\n\n\nWorkshop\n\n\n\n\n\n\nMar 3, 2025\n\n\nMustafa Aslan\n\n\n\n\n\nNo matching items"
   },
@@ -4673,7 +4673,7 @@
     "href": "workshops/trainings/rl_index.html",
     "title": "Introduction to Reinforcement Learning",
     "section": "",
-    "text": "Slides  Code\nDate: May 29, 2025 10:00 AM – 13:00 PM\nEvent: Data Lab for Social Good Training Session\nLocation: Aberconway Building Meeting Room, Cardiff University, UK"
+    "text": "Slides  Code"
   },
   {
     "objectID": "workshops/trainings/rl_index.html#who-is-the-course-for",
@@ -4722,7 +4722,7 @@
     "href": "workshops/trainings/py_index.html",
     "title": "Basics of Python and Introduction to Quarto in Visual Studio Code",
     "section": "",
-    "text": "Slides\nDate: Mar 3 2025 11:00 AM – 13:00 PM\nEvent: Data Lab for Social Good Training Session\nLocation: Aberconway Building Meeting Room, Cardiff University, UK"
+    "text": "Slides\n\nDate: Mar 3 2025 11:00 AM – 13:00 PM\nEvent: Data Lab for Social Good Training Session\nLocation: Aberconway Building Meeting Room, Cardiff University, UK"
   },
   {
     "objectID": "workshops/intro_python/intro_to_python_part_3.html#picture",
@@ -5688,7 +5688,7 @@
     "href": "talks/presentations/wgsss.html",
     "title": "Forecasting Mental Health Hospital Bed Occupancy: A Regime-Switching AutoRegressive Hidden Markov Model Approach",
     "section": "",
-    "text": "Slides\nDate: Sep 16 2025 11:00 AM – 13:00 PM\nEvent: 5th Welsh Postgraduate Research Cluster Workshop\nLocation: School of Management, Swansea University, UK"
+    "text": "Slides"
   },
   {
     "objectID": "learn/prob_stats/mc_integration.html",
@@ -6059,7 +6059,7 @@
     "href": "talks/presentations/sword.html",
     "title": "Enhancing Discharge Care Planning: A Probabilistic Data-Driven Approach",
     "section": "",
-    "text": "Slides\nDate: Oct 9 2025 18:15 PM\nEvent: SWORD network event\nLocation: School of Mathematics, Cardiff University, UK"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/sword.html#context",
@@ -6087,7 +6087,7 @@
     "href": "workshops/trainings/causal_ml.html",
     "title": "Causal Inference via Machine Learning",
     "section": "",
-    "text": "Slides\nDate: February 13, 2026 10:00 AM – 13:00 PM\nEvent: Data Lab for Social Good Training Session\nLocation: Aberconway Building Meeting Room, Cardiff University, UK"
+    "text": "Slides"
   },
   {
     "objectID": "workshops/trainings/causal_ml.html#who-is-the-course-for",
@@ -7389,7 +7389,7 @@
     "href": "talks/presentations/qqf.html",
     "title": "Forecast-Driven Two-Stage Stochastic Programming for Nurse Rostering in Mental Healthcare",
     "section": "",
-    "text": "Slides\nDate: Mar 13 2026 12:00-17:00\nEvent: Quarterly Forecasting Forum\nLocation: Cardiff Business School, Cardiff University, UK"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/qqf.html#context",
@@ -7417,7 +7417,7 @@
     "href": "talks/presentations/phd_forum.html",
     "title": "AI in Research & Social Care",
     "section": "",
-    "text": "Slides\nDate: Apr 23 2026 12:00-17:00\nEvent: Care PhD Forum\nLocation: Spark, Cardiff University, UK"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/phd_forum.html#context",
@@ -7844,7 +7844,7 @@
     "href": "talks/presentations/ifors.html",
     "title": "Integrating Regime-Switching Probabilistic Forecasts into Stochastic Optimization for Nurse Rostering in Mental Health Wards",
     "section": "",
-    "text": "Slides\nDate: July 11 2026 12:00-17:00\nEvent: IFORS 2026\nLocation: University of Vienna, Austria"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/ifors.html#context",
@@ -8005,7 +8005,7 @@
     "href": "talks/presentations/exeter_visit.html",
     "title": "From Admission to Discharge: Dynamically Updating Length of Stay Forecasts with Causal Diagnostic and Operational Penalties",
     "section": "",
-    "text": "Slides\nDate: July 11 2026 12:00-17:00\nEvent: University of Exeter Visit\nLocation: Exeter, UK"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/exeter_visit.html#context",
@@ -8383,7 +8383,7 @@
     "href": "talks/presentations/ors.html",
     "title": "Forecast all at once: A multi-series forecasting approach for hospital discharges and admissions",
     "section": "",
-    "text": "Slides\nDate: September 10 2026 10:45-11:30\nEvent: The Operational Research Society\nLocation: University of Nottingham, UK"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/ors.html#context",
@@ -8649,7 +8649,7 @@
     "href": "talks/presentations/sphere.html",
     "title": "Forecasting Severe Acute Patient Harm Resulting from Emergency Department Delays",
     "section": "",
-    "text": "Slides\nDate: September 23 2026 14:45\nEvent: NHS SPHERE-PPL Forecasting Contest\nOrganizer: NHS Bristol, North Somerset and South Gloucestershire ICB"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/sphere.html#context",
@@ -8684,7 +8684,7 @@
     "href": "talks/presentations/kurd_conf.html",
     "title": "Discharge Care Coordination in Healthcare: Leveraging AI for Improved Patient Outcomes",
     "section": "",
-    "text": "Slides\nDate: Oct 7 2026 13:00-17:00\nEvent: Kurdish Annual Conference 2026\nLocation: University of South Wales, Cardiff UK"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/kurd_conf.html#context",
@@ -8992,7 +8992,7 @@
     "href": "talks/presentations/sword2026.html",
     "title": "From Causal Impacts of Diagnosis on Length of Stay to Reclaimed Hospital Bed Capacity",
     "section": "",
-    "text": "Slides\nDate: Oct 14 2026 18:15 PM\nEvent: SWORDS network event\nLocation: School of Mathematics, Cardiff University, UK"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/sword2026.html#context",
@@ -9139,7 +9139,7 @@
     "href": "talks/presentations/wgsss2026.html",
     "title": "Forecasting of Hospital Patient Flow: An Interdependent Multi-Series Approach to Cross-Specialty Dynamics",
     "section": "",
-    "text": "Slides\nDate: November 2, 2026\nEvent: 6th Welsh Postgraduate Research Conference 2026 — Wales Graduate School for the Social Sciences (WGSSS) (Economy, Enterprise, and Productivity Cluster)\nLocation: Prichard Jones Hall, Bangor University, UK"
+    "text": "Slides"
   },
   {
     "objectID": "talks/presentations/wgsss2026.html#context",
