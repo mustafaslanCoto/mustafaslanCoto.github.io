@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap');
 /* background-color: #FAF8F5 */
 /* button colors and links: #20808D */
 /* hover color for buttons and links: #20B8CD */
@@ -9,8 +8,8 @@
 /* Force social buttons to use your custom colors */
 .btn-outline-primary,
 .btn-outline-primary:visited {
-  background-color: #FAF8F5 !important;
-  color: #20808D !important;
+  background-color: #20808D !important;
+  color: #FAF8F5 !important;
   border: 1px solid #20808D !important;
   box-shadow: none !important;
 }
@@ -27,8 +26,8 @@
 /* Force icons inside buttons to match text color */
 .btn-outline-primary i,
 .btn-outline-primary svg {
-  color: #20808D !important;
-  fill: #20808D !important;
+  color: #FAF8F5 !important;
+  fill: #FAF8F5 !important;
 }
 
 
@@ -40,7 +39,7 @@
 .btn-outline-primary:focus svg,
 .btn-outline-primary:active svg {
   color: #FAF8F5 !important;
-  fill:#20B8CD !important;
+  fill: #FAF8F5 !important;
 }
 
 
@@ -146,11 +145,10 @@ a[href*="linkedin.com"]:hover {
 
 /* =========================================================
    NAVBAR — Off White on Turquoise 500 (contrast 4.4:1 → use medium weight / larger text)
-   Narrow serif (Newsreader) to match the home-page slogan
+   Uses theme sans-serif instead of serif
    ========================================================= */
 .navbar {
   background-color: #20808D !important;   /* Turquoise 500 */
-  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
 }
 
 /* Brand, menu links and tool icons */
@@ -275,3 +273,47 @@ div.callout .callout-title {
 
 
 /* Only style */
+
+/* Listing items (Talks, Workshops, Blog) — subtle hover highlight */
+.quarto-listing-default .quarto-post {
+  padding: 1rem 0.9rem;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.quarto-listing-default .quarto-post:hover {
+  background-color: rgba(32, 128, 141, 0.06);
+  transform: translateY(-2px);
+}
+.quarto-listing-default .quarto-post .listing-title {
+  transition: color 0.2s ease;
+}
+.quarto-listing-default .quarto-post:hover .listing-title {
+  color: #20808D;
+}
+
+/* Date / Event / Location card on Talk & Workshop pages */
+.talk-meta {
+  background: #ffffff;
+  border: 1px solid #e6e2da;
+  border-left: 4px solid #20808D;
+  border-radius: 10px;
+  padding: 0.9rem 1.25rem;
+  margin: 1.2rem 0 1.6rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+.talk-meta p {
+  margin: 0;
+  padding-left: 6rem;
+  line-height: 1.85;
+  color: #222;
+}
+.talk-meta strong {
+  display: inline-block;
+  width: 6rem;
+  margin-left: -6rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #114F56;
+}
