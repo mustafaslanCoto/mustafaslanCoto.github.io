@@ -21,10 +21,9 @@ format:
         \definecolor{mycolor}{HTML}{20808D}
         \let\oldhref\href
         \renewcommand{\href}[2]{\oldhref{#1}{\textmd{#2}}}
-        \usepackage{xcolor}
         \definecolor{mybgcolor}{HTML}{FBFAF4}
-        \usepackage{pagecolor}
         \pagecolor{mybgcolor}
+        \usepackage{needspace}
 address: "Cardiff Business School, Colum Drive, Cardiff CF10 3EU, UK"
 linkedin: aslanmu
 email: aslanm@cardiff.ac.uk
@@ -71,10 +70,10 @@ format-links:
 
 \sectionline
 
-**Integrating Regime-Switching Probabilistic Forecasts into Stochastic Optimization for Nurse Rostering in Mental Health Wards**\
+**Integrating Regime-Switching Probabilistic Forecasts into Stochastic Optimization for Nurse Staffing in Mental Health Wards**\
 [*European Journal of Operational Research*]{.cvinstitution} \hfill [*2026*]{.cvdate}
 
--   *Status:* Revise & Resubmit (Major Revision)
+-   *Status:* Major Revision Submitted (Under Review)
 
 ## **TEACHING** {style="page-break-before: always"}
 
@@ -91,6 +90,24 @@ format-links:
 -   Causal Inference via Machine Learning \hfill [*Feb 2026*]{.cvdate}
 -   Introduction to Dynamic Programming and Reinforcement Learning \hfill [*May 2025*]{.cvdate}
 -   Introduction to Python and Quarto on Visual Studio Code \hfill [*Mar 2025*]{.cvdate}
+
+\needspace{10\baselineskip}
+
+## **AWARDS & COMPETITIONS**
+
+\sectionline
+
+**SPHERE-PPL Forecasting Contest** --- *[NHS Acute Patient Harm Forecasting](https://github.com/SPHERE-PPL/NHS-EAD-forecast)* \hfill [*2026*]{.cvdate}\
+**1st Place** (1--5 Day Horizon) · **2nd Place** (5--10 Day Horizon)
+
+-   Developed the winning forecasting model for team *Data Lab for Social Good* (led by Prof. Bahman Rostami-Tabar), predicting daily avoidable NHS hospital deaths from ED admission delays and competing alongside Microsoft Research.
+-   Implemented the winning model in [`peshbeen`](https://mustafaslancoto.github.io/peshbeen/), my open-source Python forecasting package.
+
+**The Best Presentation Award at the 5th Welsh Postgraduate Research Cluster Workshop** \hfill [*Sep 2025*]{.cvdate}
+
+**NATCOR Bursaries / EURO Funding for Stochastic Modelling** \hfill [*Mar 2025*]{.cvdate}
+
+**Welsh Graduate School for the Social Sciences (WGSSS) Studentship Award** \hfill [*Aug 2024*]{.cvdate}
 
 ## **WORK EXPERIENCES**
 
@@ -163,23 +180,6 @@ format-links:
     -   Reinforcement Learning and Stochastic Optimization (Powell, 2022)
     -   A Student’s Guide to Bayesian Statistics (Lambert, 2018)
     -   Dive into deep learning (Zhang, 2022)
-
-## **AWARDS & COMPETITIONS**
-
-\sectionline
-
-**Winner (1st Place, 1–5 Day Horizon) & 2nd Place (5–10 Day Horizon)**\
-[*SPHERE-PPL Forecasting Contest --- NHS Acute Patient Harm Forecasting*]{.cvinstitution} \hfill [*2026*]{.cvdate}
-
--   Member of team *Data Lab for Social Good* (led by Prof. Bahman Rostami-Tabar).
--   Developed the winning forecasting model implemented in the forecasting package I have been developing, [`peshbeen`](https://mustafaslancoto.github.io/peshbeen/), predicting daily avoidable NHS hospital deaths from ED admission delays.
--   Secured **1st place** (1--5 day horizon) and **2nd place** (5--10 day horizon, behind Microsoft Research).
-
-**Welsh Graduate School for the Social Sciences (WGSSS) Studentship Award** \hfill [*Aug 2024*]{.cvdate}
-
-**NATCOR Bursaries / EURO Funding for Stochastic Modelling** \hfill [*Mar 2025*]{.cvdate}
-
-**The Best Presentation Award at the 5th Welsh Postgraduate Research Cluster Workshop** \hfill [*Sep 2025*]{.cvdate}
 
 ::: print-only
 ## **References** {.unlisted}
