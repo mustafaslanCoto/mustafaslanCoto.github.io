@@ -7,6 +7,8 @@
    Palette: bg #FAF8F5 · teal #20808D · hover #20B8CD
    ========================================================= */
 
+html { scroll-behavior: smooth; }
+
 /* Wide, centred container (page-layout: full removes Quarto's narrow column) */
 .home-wrap {
   max-width: 1140px;
@@ -166,6 +168,43 @@
   text-decoration: none !important;
 }
 
+/* Subtle affiliation chips under hero subtitle */
+.hero-affiliations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.65rem 0 1.05rem;
+}
+.hero-affiliations p { display: contents; }
+.hero-affiliations a.affil-chip,
+.hero-affiliations a.affil-chip:visited {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.28rem 0.78rem;
+  border-radius: 999px;
+  background: rgba(32, 128, 141, 0.06);
+  border: 1px solid rgba(32, 128, 141, 0.28);
+  color: #114F56 !important;
+  font-size: 0.84rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.hero-affiliations a.affil-chip i {
+  color: #20808D;
+  font-size: 0.85em;
+}
+.hero-affiliations a.affil-chip:hover,
+.hero-affiliations a.affil-chip:focus-visible {
+  background: rgba(32, 128, 141, 0.12);
+  border-color: #20808D;
+  color: #20808D !important;
+  text-decoration: none !important;
+  transform: translateY(-1px);
+}
+
 .kw   { font-weight: 600; color: #1d1d1f; }
 .arrow{ color: #20808D; font-weight: 700; margin: 0 0.25rem; }
 
@@ -192,6 +231,7 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #555;
+  scroll-margin-top: 5rem;
 }
 
 /* Layout: [ forecasting → optimisation ] + causal ML */
@@ -305,6 +345,56 @@
   background: rgba(32, 128, 141, 0.10);
   color: #20808D;
   font-size: 1.2rem;
+}
+
+/* ---------- Research appointments cards ---------- */
+.appointments-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+.appointment-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e6e2da;
+  border-radius: 12px;
+  padding: 1.5rem 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.appointment-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(17, 79, 86, 0.12);
+  border-color: #20808D;
+}
+.appointment-card > p:first-child {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+.appointment-card h3 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0.5rem 0 0.15rem;
+  border: none;
+  color: #121516;
+}
+.appointment-card p { font-size: 0.93rem; line-height: 1.65; color: #444; }
+.appointment-card p:last-child { margin-bottom: 0; }
+.appointment-card strong { color: #114F56; font-weight: 600; }
+.appointment-card a,
+.appointment-card a:visited {
+  color: #114F56 !important;
+  text-decoration: none !important;
+  font-weight: 500;
+}
+.appointment-card a:hover,
+.appointment-card a:focus {
+  color: #20808D !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
 }
 
 /* ---------- Awards cards ---------- */
@@ -421,6 +511,7 @@
 
 /* ---------- Responsive ---------- */
 @media (max-width: 992px) {
+  .appointments-grid { grid-template-columns: 1fr; }
   .awards-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 992px) {

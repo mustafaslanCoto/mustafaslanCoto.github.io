@@ -35,6 +35,11 @@ resources:
 
 [[Cardiff University](https://www.cardiff.ac.uk/) · [Data Lab for Social Good](https://www.cardiff.ac.uk/research/explore/research-units/data-lab-for-social-good)]{.hero-subtitle}
 
+::: {.hero-affiliations}
+[<i class="fas fa-building-columns"></i> Research Assistant · Saïd Business School, University of Oxford](#research-appointments){.affil-chip}
+[<i class="fas fa-hospital"></i> Honorary Researcher · Cardiff & Vale UHB (NHS Wales)](#research-appointments){.affil-chip}
+:::
+
 I am a PhD researcher in the Data Lab for Social Good Research Group at Cardiff University, UK. My research tackles **delays and inefficiencies in hospital discharge and patient flow**. To address them, I develop decision-making frameworks that combine probabilistic forecasting, sequential optimisation and causal machine learning, helping healthcare providers coordinate discharge care, plan their workforce and deliver patient care more effectively under uncertainty.
 
 I also enjoy developing predictive models from scratch in Python as reusable open-source packages, such as [`peshbeen`](https://mustafaslancoto.github.io/peshbeen/) for forecasting, so that research can move into real-world practice across domains.
@@ -99,6 +104,32 @@ Understanding the **isolated impact of key factors** on the usage of healthcare 
 :::
 
 ::::::
+
+[Research Appointments]{#research-appointments .section-label}
+
+:::: {.appointments-grid}
+
+::: {.appointment-card}
+[<i class="fas fa-building-columns"></i>]{.award-icon} [Nov 2026 – Feb 2027]{.award-date}
+
+### Research Assistant
+
+[[Saïd Business School, University of Oxford](https://www.sbs.ox.ac.uk/)]{.award-org}
+
+Working on **Integrated Multi-Series Probabilistic Forecasting and Rolling-Horizon Stochastic Optimization for Hospital-Wide Discharge Planning**, supervised by [Dr. Siddharth Arora](https://www.sbs.ox.ac.uk/about-us/people/siddharth-arora) (University of Oxford) and [Prof. Bahman Rostami-Tabar](https://bahmanrostamitabar.github.io/) (Cardiff University).
+:::
+
+::: {.appointment-card}
+[<i class="fas fa-hospital"></i>]{.award-icon} [Ongoing]{.award-date}
+
+### Honorary Researcher
+
+[[Cardiff and Vale University Health Board (NHS Wales)](https://cavuhb.nhs.wales/)]{.award-org}
+
+Hold an honorary research contract with the Health Board, where my PhD research is formally registered as a **Quality Improvement (QI) Project**. I collaborate with NHS clinical and operational stakeholders to validate my predictive and prescriptive models, ensuring their reliability and practical applicability in real-world hospital patient flow.
+:::
+
+::::
 
 [Awards]{.section-label}
 

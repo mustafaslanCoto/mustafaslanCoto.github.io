@@ -75,6 +75,26 @@ format-links:
 
 -   *Status:* Major Revision Submitted (Under Review)
 
+\needspace{6\baselineskip}
+
+## **RESEARCH APPOINTMENTS**
+
+\sectionline
+
+**Research Assistant**\
+[*Saïd Business School, University of Oxford, Oxford, UK*]{.cvinstitution} \hfill [*Nov 2026 --- Feb 2027*]{.cvdate}
+
+-   *Project:* Integrated Multi-Series Probabilistic Forecasting and Rolling-Horizon Stochastic Optimization for Hospital-Wide Discharge Planning.
+-   *Supervisors:* [Dr. Siddharth Arora](https://www.sbs.ox.ac.uk/about-us/people/siddharth-arora) (University of Oxford) and [Prof. Bahman Rostami-Tabar](https://bahmanrostamitabar.github.io/) (Cardiff University).
+
+**Honorary Researcher**\
+[*Cardiff and Vale University Health Board (NHS Wales), Cardiff, UK*]{.cvinstitution} \hfill [*Ongoing*]{.cvdate}
+
+-   Hold an honorary research contract with the Health Board, where my PhD research is formally registered as a Quality Improvement (QI) Project.
+-   Collaborate with NHS clinical and operational stakeholders to validate my predictive and prescriptive models, ensuring their reliability and practical applicability in real-world hospital patient flow.
+
+\needspace{6\baselineskip}
+
 ## **TEACHING** {style="page-break-before: always"}
 
 \sectionline
@@ -91,7 +111,7 @@ format-links:
 -   Introduction to Dynamic Programming and Reinforcement Learning \hfill [*May 2025*]{.cvdate}
 -   Introduction to Python and Quarto on Visual Studio Code \hfill [*Mar 2025*]{.cvdate}
 
-\needspace{10\baselineskip}
+\needspace{6\baselineskip}
 
 ## **AWARDS & COMPETITIONS**
 
