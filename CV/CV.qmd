@@ -10,6 +10,11 @@ format:
     urlcolor: "mycolor"
     citecolor: "mycolor"
     fontsize: 10pt
+    geometry:
+      - top=0.8in
+      - bottom=0.8in
+      - left=0.9in
+      - right=0.9in
     include-in-header:
       text: |
         \usepackage{enumitem}
@@ -77,7 +82,7 @@ format-links:
 
 \needspace{6\baselineskip}
 
-## **RESEARCH APPOINTMENTS**
+## **RESEARCH APPOINTMENTS & PLACEMENTS**
 
 \sectionline
 
@@ -90,8 +95,14 @@ format-links:
 **Honorary Researcher**\
 [*Cardiff and Vale University Health Board (NHS Wales), Cardiff, UK*]{.cvinstitution} \hfill [*Ongoing*]{.cvdate}
 
--   Hold an honorary research contract with the Health Board, where my PhD research is formally registered as a Quality Improvement (QI) Project.
+-   Hold an honorary research contract with the Health Board, where my PhD research is formally registered as a Quality Improvement Project.
 -   Collaborate with NHS clinical and operational stakeholders to validate my predictive and prescriptive models, ensuring their reliability and practical applicability in real-world hospital patient flow.
+
+**Graduate Researcher (ESRC Research Placement)**\
+[*Cymru Wledig LPIP Rural Wales, Cardiff University, Cardiff, UK*]{.cvinstitution} \hfill [*May 2026 --- Oct 2026*]{.cvdate}
+
+-   Built a reproducible Python pipeline linking 600 GB of live bus GPS feeds to GTFS timetables and weather (236,671 route-hours; 13.4M stops), benchmarking LightGBM/XGBoost delay models (39% variance explained) and applying Double Machine Learning to isolate causal route-geometry effects.
+-   Uncovered 26% early running and Friday peaks to guide **delay-aware timetable** redesign and reliability-based operator metrics for Welsh bus services ([interactive report](https://mustafaslancoto.github.io/marimo-outputs/apps/panctuality_report.html), [codebase](https://github.com/mustafaslanCoto/lpip_project)).
 
 \needspace{6\baselineskip}
 
@@ -143,6 +154,8 @@ format-links:
 -   Applied unsupervised machine learning techniques (DBSCAN, Gaussian mixture, K-means) to cluster customers.
 -   Hyperparameter tuning for machine learning models using Hyperopt, Optuna and KerasTuner.
 
+\needspace{5\baselineskip}
+
 **Research Associate**\
 [*The Economic Policy Research Foundation of Turkey (Think Tank), Ankara*]{.cvinstitution} \hfill [*Jan 2022 --- Apr 2024*]{.cvdate}
 
@@ -168,21 +181,16 @@ format-links:
 
 \sectionline
 
--   Healthcare analytics
--   Data-driven decision making
--   Statistical learning and Machine learning
--   Reinforcement learning and stochastic optimization
--   Time series forecasting
--   Probabilistic forecasting
+Healthcare analytics · Data-driven decision making · Statistical learning and Machine learning · Reinforcement learning and stochastic optimization · Time series forecasting · Probabilistic forecasting
 
 ## **SKILLS & EXPERTISE** {style="page-break-before: always"}
 
 \sectionline
 
-**Expertise:** Mathematical and Statistical Modeling, Machine Learning, Time Series Analysis and Forecasting, Stochastic Optimization and Reinforcement Learning, Statistical and Explanatory Data Analysis, web scraping in Python\
-**Programming:** ![](images/python.jpeg){width="15"}Python ![](images/sql.png){width="28"}SQL\
-**Reporting:** ![](images/quarto.png){width="40" height="10"}Quarto ![](images/excel.png){width="22" height="15"}Advanced Excel ![](images/qlick.png){width="23" height="10"}QlikView ![](images/sas.png){width="26"}SAS\
-**Languages** English (Fluent), Kurdish (Native), Turkish (Native)
+**Expertise:** Mathematical and Statistical Modeling, Machine Learning, Time Series Analysis and Forecasting, Stochastic Optimization and Reinforcement Learning, Causal Machine Learning, Statistical and Explanatory Data Analysis, web scraping in Python\
+**Programming:** [![](images/python.jpeg){width="15"}](https://www.python.org/) Python (data science), [\textcolor{black}{\faRust}](https://www.rust-lang.org/) Rust (fast Python backends), [![](images/sql.png){width="28"}](https://en.wikipedia.org/wiki/SQL) SQL\
+**Reporting & Notebooks:** [![](images/quarto_icon.png){width="13"}](https://quarto.org/) Quarto, [![](images/marimo.png){width="13"}](https://marimo.io/) Marimo, [![](images/jupyter.png){width="13"}](https://jupyter.org/) Jupyter, [![](images/excel.png){width="22" height="15"}](https://www.microsoft.com/en-us/microsoft-365/excel) Advanced Excel\
+**Languages:** English (Fluent), Kurdish (Native), Turkish (Native)
 
 
 ## **PROFESSIONAL DEVELOPMENT** {style="page-break-before: always"}
